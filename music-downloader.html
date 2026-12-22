@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ru"><head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10141c">
+  <meta name="theme-color" content="#0c0d0f">
   <meta name="description" content="Отдельный загрузчик для работы с VirtualDJ. Ищи музыку по названию, выбирай доступную запись и сохраняй её в MP3 или WAV.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
@@ -15,6 +15,7 @@
       <a href="index.html">Главная</a>
       <a href="dj.html">DJ</a>
       <a class="active" aria-current="page" href="music-downloader.html">Music Downloader</a>
+      <a href="plus.html">Plus</a>
       <a class="nav-github" href="https://github.com/Ixador">GitHub <span aria-hidden="true">↗</span></a>
     </nav>
   </div></header>
@@ -22,16 +23,18 @@
     <a class="back-link" href="index.html#projects">← Все проекты</a>
     <div class="detail-layout">
       <section class="detail-panel">
-        <div class="eyebrow"><span class="live-dot"></span> 02 / AUDIO TOOL · v1.1</div>
+        <div class="eyebrow"><span class="live-dot"></span> 02 / AUDIO TOOL · v1.2</div>
         <h1 class="detail-title">Music Downloader</h1>
         <p class="detail-copy">Отдельный загрузчик для работы с VirtualDJ. Ищи музыку по названию, выбирай доступную запись и сохраняй её в MP3 или WAV.</p>
         <div class="detail-actions">
-          <a class="button coral" href="https://github.com/Ixador/DJ-PROSTITUTKI/releases/download/downloader-v1.1.0/VirtualDJ_Music_Downloader_Setup_1.1.0.exe">Скачать установщик <span aria-hidden="true">↓</span></a>
-          <a class="button quiet" href="https://github.com/Ixador/DJ-PROSTITUTKI/releases/tag/downloader-v1.1.0">Страница релиза ↗</a>
+          <a class="button coral" href="https://github.com/Ixador/DJ-PROSTITUTKI/releases/download/downloader-v1.2.0/VirtualDJ_Music_Downloader_Setup_1.2.0.exe">Скачать установщик <span aria-hidden="true">↓</span></a>
+          <a class="button quiet" href="https://github.com/Ixador/DJ-PROSTITUTKI/releases/tag/downloader-v1.2.0">Страница релиза ↗</a>
+          <button class="button quiet" type="button" data-copy-page hidden>Скопировать ссылку</button>
         </div>
-        <p class="notice">Windows · Исходный код доступен на <a class="text-link" href="https://github.com/Ixador/DJ-PROSTITUTKI">GitHub</a></p>
+        <p class="notice">Windows · Исходный код доступен на <a class="text-link" href="https://github.com/Ixador/DJ-PROSTITUTKI/tree/main/tools/virtualdj_downloader">GitHub</a></p>
+        <p class="copy-status" data-copy-status aria-live="polite"></p>
       </section>
-      <div class="card-art detail-art download-art" aria-hidden="true"><div class="art-grid"></div><div class="download-symbol"><svg viewBox="0 0 100 100" fill="none"><path d="M50 17v46M31 46l19 19 19-19M22 76h56" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span class="art-label">AUDIO LIBRARY / 01</span></div>
+      <div class="detail-preview"><img src="downloader-preview.png" alt="Окно Music Downloader с результатами поиска"></div>
     </div>
     <section class="feature-section"><div class="eyebrow"><span class="small-line"></span> ВОЗМОЖНОСТИ</div><h2>Что внутри</h2>
       <div class="feature-grid">
