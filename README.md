@@ -1,4 +1,4 @@
-# Ixador Studio
+# off_games86 Studio
 
 Личный сайт музыкальных проектов. Статические HTML, CSS, JavaScript, SVG и PNG публикуются через GitHub Pages.
 
